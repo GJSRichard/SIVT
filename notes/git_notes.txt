@@ -1,0 +1,8 @@
+Git příkazy:
+
+1. git status - vypíše status repositáře
+2. git commit - uloží změny provedené na souboru
+3. git push - upload na git repozitář
+4. git pull - stahne z git repositáře na zařízení
+5. git branch - vytvoří větev
+6. git clone - stáhne kopii repozitáře na zařízení
