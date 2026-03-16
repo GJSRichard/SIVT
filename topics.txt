@@ -1,0 +1,4 @@
+1. Operační systémy
+2. programování v C++
+3. OOP v C++
+4. Github
