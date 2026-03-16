@@ -1,0 +1,10 @@
+odpověď na otázky z části C.
+
+1. Kolik máte commitů v repozitáři?
+    -8 commitů když počítám tenhle.
+2. Který commit je první? 
+    -"Initial commit"
+3. Co znamená HEAD?
+    -HEAD = specialní ukazatel na aktualníá commit (pozice v historii commitů)
+4. Co se stane, když provedete git reset --hard?
+    - vymaže VŠECHNY soubory z aktualního branch 
