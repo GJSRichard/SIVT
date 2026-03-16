@@ -6,3 +6,12 @@ Git příkazy:
 4. git pull - stahne z git repositáře na zařízení
 5. git branch - vytvoří větev
 6. git clone - stáhne kopii repozitáře na zařízení
+
+
+
+odpověď na otázky z části C:
+
+1. Rozdíl mezi revert a reset
+
+Revert - nesmaže žádné soubory
+Reset - maže soubory z větve.
